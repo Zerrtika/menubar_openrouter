@@ -27,7 +27,7 @@ credits, how much you have used, and when the balance was last refreshed.
 From macOS, in a Terminal:
 
 ```bash
-cd /path/to/zerrtika_mac_openrouter
+cd /path/to/menubar_openrouter
 chmod +x build.sh      # only needed once
 ./build.sh
 open dist/OpenRouterCredits.app
